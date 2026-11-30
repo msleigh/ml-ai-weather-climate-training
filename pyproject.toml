@@ -7,15 +7,15 @@ requires-python = "==3.11.*"
 # Older versions of PyTorch and NumPy required for Intel CPUs
 dependencies = [
     "eccodes>=2.45.0",
-    "jupyterlab>=4.5.2",
+    "jupyterlab>=4.5.11",
     "matplotlib>=3.10.8",
     "numpy>=2.4.0",
-    "torch>=2.9.1",
-    "requests>=2.32.5",
-    "torchvision>=0.24.1",
-    "pip>=25.3",
+    "torch>=2.13.0",
+    "requests>=2.33.0",
+    "torchvision>=0.28.0",
+    "pip>=26.2",
     "ipywidgets>=8.1.8",
-    "sentence-transformers==5.5.1",
+    "sentence-transformers==5.6.0",
     "faiss-cpu==1.14.3",
 ]
 

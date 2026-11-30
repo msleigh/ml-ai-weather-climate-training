@@ -47,10 +47,24 @@ To open the main scratch notebook containing my work:
 uv run jupyter lab notebooks/scratch.ipynb
 ```
 
+To open the end-to-end RAG example (my version):
+
+```bash
+uv run jupyter lab notebooks/rag_openifs.ipynb
+```
+
+This OpenIFS RAG notebook currently implements indexing, retrieval, context
+construction and local LLM answering; answer quality and embedding/ranking
+strategy are still work-in-progress.
+
 ## Highlights
+
+This is a work-in-progress, but starting to be useful.
 
 The table of contents below is long; these are the most developed sections, worth a look first:
 
+- **Retrieval-augmented generation (RAG)** (applied to OpenIFS) —
+  [Lecture 7](#lecture-7---retrieval-augmented-generation-rag)
 - **Transformers and LLMs built from scratch** (embeddings, attention, training) —
   [Lecture 6](#lecture-6---large-language-models)
 - **Neural network architectures** (feed-forward, graph, convolutional, LSTM) —
